@@ -6,7 +6,7 @@
 [extension]
 id = "gemini"
 name = "Gemini CLI"
-version = "0.3.0"
+version = "0.3.1"
 node = ">=0.6,<1"
 publisher = "aurelio"
 summary = "Google's coding agent. Nodes don't run agents on it yet."

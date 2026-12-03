@@ -19,7 +19,8 @@ pointman add gemini
 - **Yours stays yours:** a Gemini CLI you installed yourself (Homebrew, npm, nix) counts as installed and
   comes first. `pointman add` leaves it as it is, `pointman upgrade` doesn't touch it, and `pointman remove`
   never takes it away.
-- **Signing in:** sign Gemini CLI in on each machine as it asks. `pointman health` can't tell whether it's
+- **Signing in:** sign Gemini CLI in on each machine: `/gemini add` in the app opens a terminal there
+  running `gemini`, which asks how (`pointman gemini add` in a terminal on the machine). `pointman health` can't tell whether it's
   signed in: Gemini CLI doesn't say.
 
 ## Upgrade, remove, versions

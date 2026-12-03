@@ -6,8 +6,8 @@
 [extension]
 id = "gemini"
 name = "Gemini CLI"
-version = "0.3.1"
-node = ">=0.6,<1"
+version = "0.3.2"
+node = ">=0.6.2,<1"           # [harness.sign_in] args: older nodes refuse it
 publisher = "aurelio"
 summary = "Google's coding agent. Nodes don't run agents on it yet."
 
@@ -23,3 +23,5 @@ package = "@google/gemini-cli"
 
 [harness.sign_in]
 how = "gemini"
+# `/gemini add` in the app (`pointman gemini add` on the machine) runs gemini alone: it asks how to sign in.
+args = []
